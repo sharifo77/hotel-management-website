@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Management Website",
+  "description": "Unveil the cultural majesty of Mataya Resort in the Konso Zone. A premium, fully responsive booking management experience inspired by Ethiopia's UNESCO World Heritage stone terraces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
